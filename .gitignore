@@ -1,0 +1,22 @@
+# Large dataset files (exceeds GitHub 100MB limit)
+Dataset/AmazonFoodReviews.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# OS
+.DS_Store
+Thumbs.db
